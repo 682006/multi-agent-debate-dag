@@ -1,0 +1,750 @@
+[
+  {
+    "timestamp": "2025-12-26T21:54:15.075511",
+    "node": "Logger",
+    "event_type": "session_start",
+    "data": {
+      "topic": "\"Should AI be regulated like medicine?\"?",
+      "session_timestamp": "2025-12-26T21:54:15.075511",
+      "log_file": "./logs/debate_log_20251226_215415.json"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.076662",
+    "node": "AgentA",
+    "event_type": "argument_generated",
+    "data": {
+      "agent": "A",
+      "round": 1,
+      "argument": "Based on empirical evidence, \"Should AI be regulated like medicine?\"?. Research demonstrates that systematic analysis shows clear causal relationships. Furthermore, peer-reviewed studies validate this approach.",
+      "argument_length": 25,
+      "metadata": {
+        "word_count": 25,
+        "uses_evidence": true,
+        "coherence_score": 0.2,
+        "length_valid": true
+      }
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.076662",
+    "node": "ValidationNode",
+    "event_type": "validation_result",
+    "data": {
+      "valid": true,
+      "round": 1,
+      "agent": "A",
+      "checks": {
+        "length": {
+          "valid": true,
+          "length": 25,
+          "message": "Length acceptable"
+        },
+        "structure": {
+          "sentence_count": 4,
+          "has_connectives": true,
+          "warnings": []
+        },
+        "coherence": {
+          "topic_relevance": 0.75,
+          "has_negation": false,
+          "warnings": []
+        },
+        "contradiction": {
+          "self_contradictions": 0,
+          "warnings": []
+        }
+      },
+      "errors": [],
+      "warnings": [],
+      "timestamp": "2025-12-26T21:54:15.076662"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.076662",
+    "node": "MemoryNode",
+    "event_type": "argument_recorded",
+    "data": {
+      "agent": "A",
+      "round": 1,
+      "argument_preview": "Based on empirical evidence, \"Should AI be regulated like medicine?\"?. Research demonstrates that sy"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.076662",
+    "node": "RoundsCoordinator",
+    "event_type": "state_transition",
+    "data": {
+      "round": 0,
+      "agent_just_spoke": "A",
+      "next_agent": "B",
+      "round_complete": false,
+      "debate_complete": false,
+      "total_turns_so_far": 1,
+      "agent_a_turns_completed": 1,
+      "agent_b_turns_completed": 0,
+      "message": "\u2705 Round 1/8 - Agent A has spoken",
+      "timestamp": "2025-12-26T21:54:15.076662"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.077669",
+    "node": "AgentB",
+    "event_type": "argument_generated",
+    "data": {
+      "agent": "B",
+      "round": 1,
+      "argument": "Philosophically speaking, one must consider the fundamental nature of this question. One could argue that the opposing view has philosophical merit. Yet fundamentally, deeper analysis reveals a more nuanced truth.",
+      "argument_length": 30,
+      "metadata": {
+        "word_count": 30,
+        "uses_evidence": false,
+        "coherence_score": 0.0,
+        "length_valid": true
+      }
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.077669",
+    "node": "ValidationNode",
+    "event_type": "validation_result",
+    "data": {
+      "valid": true,
+      "round": 1,
+      "agent": "B",
+      "checks": {
+        "length": {
+          "valid": true,
+          "length": 30,
+          "message": "Length acceptable"
+        },
+        "structure": {
+          "sentence_count": 3,
+          "has_connectives": true,
+          "warnings": []
+        },
+        "coherence": {
+          "topic_relevance": 0.0,
+          "has_negation": false,
+          "warnings": [
+            "\u26a0\ufe0f  Low topic relevance (0%)"
+          ]
+        },
+        "contradiction": {
+          "self_contradictions": 0,
+          "warnings": []
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "\u26a0\ufe0f  Low topic relevance (0%)"
+      ],
+      "timestamp": "2025-12-26T21:54:15.077669"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.077669",
+    "node": "MemoryNode",
+    "event_type": "argument_recorded",
+    "data": {
+      "agent": "B",
+      "round": 1,
+      "argument_preview": "Philosophically speaking, one must consider the fundamental nature of this question. One could argue"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.077669",
+    "node": "RoundsCoordinator",
+    "event_type": "state_transition",
+    "data": {
+      "round": 1,
+      "agent_just_spoke": "B",
+      "next_agent": "A",
+      "round_complete": true,
+      "debate_complete": false,
+      "total_turns_so_far": 2,
+      "agent_a_turns_completed": 1,
+      "agent_b_turns_completed": 1,
+      "message": "\u2705 Round 1/8 - Agent B has spoken | Next: Agent A",
+      "timestamp": "2025-12-26T21:54:15.077669"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.078675",
+    "node": "AgentA",
+    "event_type": "argument_generated",
+    "data": {
+      "agent": "A",
+      "round": 2,
+      "argument": "Building on my previous argument, systematic analysis shows clear causal relationships. Additional evidence suggests peer-reviewed studies validate this approach.",
+      "argument_length": 19,
+      "metadata": {
+        "word_count": 19,
+        "uses_evidence": true,
+        "coherence_score": 0.0,
+        "length_valid": false
+      }
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.078675",
+    "node": "ValidationNode",
+    "event_type": "validation_result",
+    "data": {
+      "valid": true,
+      "round": 2,
+      "agent": "A",
+      "checks": {
+        "length": {
+          "valid": true,
+          "length": 19,
+          "message": "Length acceptable"
+        },
+        "structure": {
+          "sentence_count": 2,
+          "has_connectives": false,
+          "warnings": []
+        },
+        "repetition": {
+          "valid": true,
+          "similarity": 0.0,
+          "message": "No significant repetition detected",
+          "warnings": []
+        },
+        "coherence": {
+          "topic_relevance": 0.0,
+          "has_negation": false,
+          "warnings": [
+            "\u26a0\ufe0f  Low topic relevance (0%)"
+          ]
+        },
+        "contradiction": {
+          "self_contradictions": 0,
+          "warnings": []
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "\u26a0\ufe0f  Low topic relevance (0%)"
+      ],
+      "timestamp": "2025-12-26T21:54:15.078675"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.078675",
+    "node": "MemoryNode",
+    "event_type": "argument_recorded",
+    "data": {
+      "agent": "A",
+      "round": 2,
+      "argument_preview": "Building on my previous argument, systematic analysis shows clear causal relationships. Additional e"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.078675",
+    "node": "RoundsCoordinator",
+    "event_type": "state_transition",
+    "data": {
+      "round": 1,
+      "agent_just_spoke": "A",
+      "next_agent": "B",
+      "round_complete": false,
+      "debate_complete": false,
+      "total_turns_so_far": 3,
+      "agent_a_turns_completed": 2,
+      "agent_b_turns_completed": 1,
+      "message": "\u2705 Round 2/8 - Agent A has spoken",
+      "timestamp": "2025-12-26T21:54:15.078675"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.080673",
+    "node": "AgentB",
+    "event_type": "argument_generated",
+    "data": {
+      "agent": "B",
+      "round": 2,
+      "argument": "Philosophically speaking, one must consider the fundamental nature of this question. One could argue that the opposing view has philosophical merit. Yet fundamentally, deeper analysis reveals a more nuanced truth.",
+      "argument_length": 30,
+      "metadata": {
+        "word_count": 30,
+        "uses_evidence": false,
+        "coherence_score": 0.0,
+        "length_valid": true
+      }
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.080673",
+    "node": "ValidationNode",
+    "event_type": "validation_result",
+    "data": {
+      "valid": false,
+      "round": 2,
+      "agent": "B",
+      "checks": {
+        "length": {
+          "valid": true,
+          "length": 30,
+          "message": "Length acceptable"
+        },
+        "structure": {
+          "sentence_count": 3,
+          "has_connectives": true,
+          "warnings": []
+        },
+        "repetition": {
+          "valid": false,
+          "similarity": 1.0,
+          "message": "Argument too similar to prior statement (similarity: 100.00%)",
+          "warnings": []
+        },
+        "coherence": {
+          "topic_relevance": 0.0,
+          "has_negation": false,
+          "warnings": [
+            "\u26a0\ufe0f  Low topic relevance (0%)"
+          ]
+        },
+        "contradiction": {
+          "self_contradictions": 0,
+          "warnings": []
+        }
+      },
+      "errors": [
+        "Argument too similar to prior statement (similarity: 100.00%)"
+      ],
+      "warnings": [
+        "\u26a0\ufe0f  Low topic relevance (0%)"
+      ],
+      "timestamp": "2025-12-26T21:54:15.080673"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.080673",
+    "node": "MemoryNode",
+    "event_type": "argument_recorded",
+    "data": {
+      "agent": "B",
+      "round": 2,
+      "argument_preview": "Philosophically speaking, one must consider the fundamental nature of this question. One could argue"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.080673",
+    "node": "RoundsCoordinator",
+    "event_type": "state_transition",
+    "data": {
+      "round": 2,
+      "agent_just_spoke": "B",
+      "next_agent": "A",
+      "round_complete": true,
+      "debate_complete": false,
+      "total_turns_so_far": 4,
+      "agent_a_turns_completed": 2,
+      "agent_b_turns_completed": 2,
+      "message": "\u2705 Round 2/8 - Agent B has spoken | Next: Agent A",
+      "timestamp": "2025-12-26T21:54:15.080673"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.083670",
+    "node": "AgentA",
+    "event_type": "argument_generated",
+    "data": {
+      "agent": "A",
+      "round": 3,
+      "argument": "Consider the quantifiable risks: systematic analysis shows clear causal relationships. We have peer-reviewed studies validate this approach. This leads to this rigorous framework provides the best pathway forward.",
+      "argument_length": 28,
+      "metadata": {
+        "word_count": 28,
+        "uses_evidence": true,
+        "coherence_score": 0.0,
+        "length_valid": true
+      }
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.083670",
+    "node": "ValidationNode",
+    "event_type": "validation_result",
+    "data": {
+      "valid": true,
+      "round": 3,
+      "agent": "A",
+      "checks": {
+        "length": {
+          "valid": true,
+          "length": 28,
+          "message": "Length acceptable"
+        },
+        "structure": {
+          "sentence_count": 3,
+          "has_connectives": false,
+          "warnings": [
+            "\u26a0\ufe0f  Argument lacks logical connectives (and, but, therefore, etc.)"
+          ]
+        },
+        "repetition": {
+          "valid": true,
+          "similarity": 0.0,
+          "message": "No significant repetition detected",
+          "warnings": []
+        },
+        "coherence": {
+          "topic_relevance": 0.0,
+          "has_negation": false,
+          "warnings": [
+            "\u26a0\ufe0f  Low topic relevance (0%)"
+          ]
+        },
+        "contradiction": {
+          "self_contradictions": 0,
+          "warnings": []
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "\u26a0\ufe0f  Argument lacks logical connectives (and, but, therefore, etc.)",
+        "\u26a0\ufe0f  Low topic relevance (0%)"
+      ],
+      "timestamp": "2025-12-26T21:54:15.083670"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.083670",
+    "node": "MemoryNode",
+    "event_type": "argument_recorded",
+    "data": {
+      "agent": "A",
+      "round": 3,
+      "argument_preview": "Consider the quantifiable risks: systematic analysis shows clear causal relationships. We have peer-"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.083670",
+    "node": "RoundsCoordinator",
+    "event_type": "state_transition",
+    "data": {
+      "round": 2,
+      "agent_just_spoke": "A",
+      "next_agent": "B",
+      "round_complete": false,
+      "debate_complete": false,
+      "total_turns_so_far": 5,
+      "agent_a_turns_completed": 3,
+      "agent_b_turns_completed": 2,
+      "message": "\u2705 Round 3/8 - Agent A has spoken",
+      "timestamp": "2025-12-26T21:54:15.083670"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.086728",
+    "node": "AgentB",
+    "event_type": "argument_generated",
+    "data": {
+      "agent": "B",
+      "round": 3,
+      "argument": "Philosophically speaking, one must consider the fundamental nature of this question. One could argue that the opposing view has philosophical merit. Yet fundamentally, deeper analysis reveals a more nuanced truth.",
+      "argument_length": 30,
+      "metadata": {
+        "word_count": 30,
+        "uses_evidence": false,
+        "coherence_score": 0.0,
+        "length_valid": true
+      }
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.086728",
+    "node": "ValidationNode",
+    "event_type": "validation_result",
+    "data": {
+      "valid": false,
+      "round": 3,
+      "agent": "B",
+      "checks": {
+        "length": {
+          "valid": true,
+          "length": 30,
+          "message": "Length acceptable"
+        },
+        "structure": {
+          "sentence_count": 3,
+          "has_connectives": true,
+          "warnings": []
+        },
+        "repetition": {
+          "valid": false,
+          "similarity": 1.0,
+          "message": "Argument too similar to prior statement (similarity: 100.00%)",
+          "warnings": []
+        },
+        "coherence": {
+          "topic_relevance": 0.0,
+          "has_negation": false,
+          "warnings": [
+            "\u26a0\ufe0f  Low topic relevance (0%)"
+          ]
+        },
+        "contradiction": {
+          "self_contradictions": 0,
+          "warnings": []
+        }
+      },
+      "errors": [
+        "Argument too similar to prior statement (similarity: 100.00%)"
+      ],
+      "warnings": [
+        "\u26a0\ufe0f  Low topic relevance (0%)"
+      ],
+      "timestamp": "2025-12-26T21:54:15.086728"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.086728",
+    "node": "MemoryNode",
+    "event_type": "argument_recorded",
+    "data": {
+      "agent": "B",
+      "round": 3,
+      "argument_preview": "Philosophically speaking, one must consider the fundamental nature of this question. One could argue"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.087731",
+    "node": "RoundsCoordinator",
+    "event_type": "state_transition",
+    "data": {
+      "round": 3,
+      "agent_just_spoke": "B",
+      "next_agent": "A",
+      "round_complete": true,
+      "debate_complete": false,
+      "total_turns_so_far": 6,
+      "agent_a_turns_completed": 3,
+      "agent_b_turns_completed": 3,
+      "message": "\u2705 Round 3/8 - Agent B has spoken | Next: Agent A",
+      "timestamp": "2025-12-26T21:54:15.087731"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.089726",
+    "node": "AgentA",
+    "event_type": "argument_generated",
+    "data": {
+      "agent": "A",
+      "round": 4,
+      "argument": "Building on my previous argument, systematic analysis shows clear causal relationships. Additional evidence suggests peer-reviewed studies validate this approach.",
+      "argument_length": 19,
+      "metadata": {
+        "word_count": 19,
+        "uses_evidence": true,
+        "coherence_score": 0.0,
+        "length_valid": false
+      }
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.090728",
+    "node": "ValidationNode",
+    "event_type": "validation_result",
+    "data": {
+      "valid": false,
+      "round": 4,
+      "agent": "A",
+      "checks": {
+        "length": {
+          "valid": true,
+          "length": 19,
+          "message": "Length acceptable"
+        },
+        "structure": {
+          "sentence_count": 2,
+          "has_connectives": false,
+          "warnings": []
+        },
+        "repetition": {
+          "valid": false,
+          "similarity": 1.0,
+          "message": "Argument too similar to prior statement (similarity: 100.00%)",
+          "warnings": []
+        },
+        "coherence": {
+          "topic_relevance": 0.0,
+          "has_negation": false,
+          "warnings": [
+            "\u26a0\ufe0f  Low topic relevance (0%)"
+          ]
+        },
+        "contradiction": {
+          "self_contradictions": 0,
+          "warnings": []
+        }
+      },
+      "errors": [
+        "Argument too similar to prior statement (similarity: 100.00%)"
+      ],
+      "warnings": [
+        "\u26a0\ufe0f  Low topic relevance (0%)"
+      ],
+      "timestamp": "2025-12-26T21:54:15.089726"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.090728",
+    "node": "MemoryNode",
+    "event_type": "argument_recorded",
+    "data": {
+      "agent": "A",
+      "round": 4,
+      "argument_preview": "Building on my previous argument, systematic analysis shows clear causal relationships. Additional e"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.090728",
+    "node": "RoundsCoordinator",
+    "event_type": "state_transition",
+    "data": {
+      "round": 3,
+      "agent_just_spoke": "A",
+      "next_agent": "B",
+      "round_complete": false,
+      "debate_complete": false,
+      "total_turns_so_far": 7,
+      "agent_a_turns_completed": 4,
+      "agent_b_turns_completed": 3,
+      "message": "\u2705 Round 4/8 - Agent A has spoken",
+      "timestamp": "2025-12-26T21:54:15.090728"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.093727",
+    "node": "AgentB",
+    "event_type": "argument_generated",
+    "data": {
+      "agent": "B",
+      "round": 4,
+      "argument": "Expanding on the ethical dimension, one must consider the fundamental nature of this question. When we examine the boundaries of this concept carefully, we find deeper analysis reveals a more nuanced truth.",
+      "argument_length": 32,
+      "metadata": {
+        "word_count": 32,
+        "uses_evidence": false,
+        "coherence_score": 0.0,
+        "length_valid": true
+      }
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.093727",
+    "node": "ValidationNode",
+    "event_type": "validation_result",
+    "data": {
+      "valid": true,
+      "round": 4,
+      "agent": "B",
+      "checks": {
+        "length": {
+          "valid": true,
+          "length": 32,
+          "message": "Length acceptable"
+        },
+        "structure": {
+          "sentence_count": 2,
+          "has_connectives": false,
+          "warnings": [
+            "\u26a0\ufe0f  Argument lacks logical connectives (and, but, therefore, etc.)"
+          ]
+        },
+        "repetition": {
+          "valid": true,
+          "similarity": 0.0,
+          "message": "No significant repetition detected",
+          "warnings": []
+        },
+        "coherence": {
+          "topic_relevance": 0.0,
+          "has_negation": false,
+          "warnings": [
+            "\u26a0\ufe0f  Low topic relevance (0%)"
+          ]
+        },
+        "contradiction": {
+          "self_contradictions": 0,
+          "warnings": []
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "\u26a0\ufe0f  Argument lacks logical connectives (and, but, therefore, etc.)",
+        "\u26a0\ufe0f  Low topic relevance (0%)"
+      ],
+      "timestamp": "2025-12-26T21:54:15.093727"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.093727",
+    "node": "MemoryNode",
+    "event_type": "argument_recorded",
+    "data": {
+      "agent": "B",
+      "round": 4,
+      "argument_preview": "Expanding on the ethical dimension, one must consider the fundamental nature of this question. When "
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.094728",
+    "node": "RoundsCoordinator",
+    "event_type": "state_transition",
+    "data": {
+      "round": 4,
+      "agent_just_spoke": "B",
+      "next_agent": "A",
+      "round_complete": true,
+      "debate_complete": false,
+      "total_turns_so_far": 8,
+      "agent_a_turns_completed": 4,
+      "agent_b_turns_completed": 4,
+      "message": "\u2705 Round 4/8 - Agent B has spoken | Next: Agent A",
+      "timestamp": "2025-12-26T21:54:15.094728"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.098150",
+    "node": "JudgeNode",
+    "event_type": "final_verdict",
+    "data": {
+      "winner": "A",
+      "winner_name": "Scientist",
+      "justification": "Agent A (Scientist) wins this debate with a score of 87.5 vs 80.0. The Scientist presented evidence-based reasoning and empirical arguments, demonstrating command of data-driven perspectives on the topic. While the Philosopher offered thoughtful philosophical considerations, the Scientist's systematic approach and focus on measurable outcomes proved more persuasive. Overall, the Scientist's arguments showed superior coherence and relevance to '\"Should AI be regulated like medicine?\"?'.",
+      "summary": "DEBATE SUMMARY\n==============\nTopic: \"Should AI be regulated like medicine?\"?\n\nAgent A (Scientist) - 4 arguments:\n\n  1. Based on empirical evidence, \"Should AI be regulated like medicine?\"?. Research demonstrates that systematic analysis sh...\n  2. Building on my previous argument, systematic analysis shows clear causal relationships. Additional evidence suggests pee...\n\nAgent B (Philosopher) - 4 arguments:\n\n  1. Philosophically speaking, one must consider the fundamental nature of this question. One could argue that the opposing v...\n  2. Philosophically speaking, one must consider the fundamental nature of this question. One could argue that the opposing v...",
+      "debate_analysis": {
+        "agent_a_score": 87.5,
+        "agent_b_score": 80.0,
+        "agent_a_strengths": [
+          "Evidence-based reasoning",
+          "Consistent position throughout debate",
+          "Systematic, data-driven approach"
+        ],
+        "agent_b_strengths": [
+          "Consistent position throughout debate",
+          "Philosophical depth and ethical consideration"
+        ],
+        "total_arguments": 8,
+        "arguments_per_agent": {
+          "Scientist": 4,
+          "Philosopher": 4
+        }
+      },
+      "timestamp": "2025-12-26T21:54:15.098150"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T21:54:15.102146",
+    "node": "Logger",
+    "event_type": "session_end",
+    "data": {
+      "session_end_time": "2025-12-26T21:54:15.102146"
+    }
+  }
+]
